@@ -54,11 +54,12 @@ clubs = {
 }
 }
 
-def show_info(event=None):
+def show_info(e):
     selected = document.querySelector("#club-select").value
     info = clubs.get(selected, {})
     lines = [f"Club Name: {selected}"]
     for key, value in info.items():
         lines.append(f"{key}: {value}")
     document.querySelector("#club-info").innerText = "\n".join(lines)
+
 
